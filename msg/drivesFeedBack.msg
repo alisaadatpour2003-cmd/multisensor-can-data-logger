@@ -1,0 +1,5 @@
+float64 actualPosition0
+float64 actualPosition1
+float64 loadcell0
+float64 loadcell1
+uint16 statusword

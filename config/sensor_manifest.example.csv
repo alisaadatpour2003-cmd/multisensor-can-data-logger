@@ -1,0 +1,4 @@
+can_id,type,other_ids,user_defined_name,sensor_name,is_selected
+800,imu,"[801, 802]",Synthetic IMU,Synthetic IMU,False
+810,emg,[],Synthetic EMG,Synthetic EMG,False
+820,insole,[],Synthetic insole,Synthetic insole,False
