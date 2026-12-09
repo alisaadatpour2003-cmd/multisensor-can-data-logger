@@ -17,6 +17,12 @@ The example runs six of the original decoder functions against deterministic byt
 | Insole | Four little-endian unsigned pressure values per 8-byte frame. |
 | Load cell | Two little-endian unsigned words. |
 
+## EMG acquisition and session logging
+
+The EMG branch selects frames by CAN identifier, decodes each eight-byte payload as four unsigned 16-bit big-endian channel values and writes them with the CAN receive timestamp. The session recorder combines these streams with IMU, insole-pressure and load-cell recordings for downstream review.
+
+The [standalone EMG prototype](examples/historical/EMG6.py) maps three CAN identifiers to four channels each. It captures the earlier CAN-to-CSV workflow. The synthetic decoder check above is the hardware-independent way to review the payload format.
+
 ## Source and hardware scope
 
 - [Logger](scripts/logger.py) and [class-based recorder](scripts/logger_class.py) implement parallel versions of the recording pipeline.
